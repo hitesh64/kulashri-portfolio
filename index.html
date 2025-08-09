@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kulashri || Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Orbitron:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js"></script>
+<script src="js/pixel-effect.js"></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">Kulashri || Portfolio</a>
+            <!-- Theme Toggle in Navbar -->
+            <div class="theme-toggle">
+                <input type="checkbox" id="theme-switch" class="theme-switch">
+                <label for="theme-switch" class="theme-label">
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                    <span class="theme-ball"></span>
+                </label>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#experience" class="nav-link">Experience</a></li>
+                <li class="nav-item"><a href="#courses" class="nav-link">Courses</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+  <!-- Hero Section -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h1 class="hero-title">Hi, I'm <span class="highlight">Kulashri</span></h1>
+        <p class="hero-subtitle">Building innovative digital experiences</p>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View Work</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+    </div>
+    <div class="hero-image">
+        <div class="hero-avatar">
+            <img src="img/my.jpeg" alt="Kulashri's portrait">
+        </div>
+    </div>
+    <div class="scroll-down">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="section-container">
+            <h2 class="section-title">About <span class="highlight">Me</span></h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <div class="image-wrapper">
+                        <div class="glow"></div>
+                        <img src="img/my.jpeg" alt="Profile Image" class="profile-img">
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>"Hello! I’m Kulashri Ingale, a passionate UI/UX designer and a BCA student with a mission to create digital experiences that are not just beautiful, but intuitive and user-centric. As a fresher, I bring curiosity, fresh ideas, and a hunger to learn—because great design isn’t just about pixels; it’s about solving real problems for real people."
+
+Why UI/UX?
+"My journey into design began when I realized how technology shapes human behavior. A well-designed app can make someone’s day easier, while a poorly designed one can cause frustration. That’s why I focus on empathy—understanding users’ needs, pain points, and behaviors—to craft solutions that are both functional and delightful."
+
+Education & Skills:
+"Currently pursuing my BCA, I’ve balanced technical coursework (like web development and HCI principles) with self-driven design projects. I’m proficient in tools like Figma and Adobe XD, and I complement my design skills with basic front-end knowledge (HTML/CSS/JS), which helps me collaborate effectively with developers."
+
+</p>
+                    <div class="about-details">
+                        <div class="detail-item">
+                            <span class="detail-label">Name:</span>
+                            <span class="detail-value">Kulashri Ingale</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">Email:</span>
+                            <span class="detail-value">kulashriingale003@gmail.com</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="detail-label">From:</span>
+                            <span class="detail-value">Jalgoan</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="section-container">
+            <h2 class="section-title">My <span class="highlight">Skills</span></h2>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3 class="category-title">Technical Skills</h3>
+                    <div class="skills-list">
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">HTML/CSS</span>
+                                <span class="skill-percent">95%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress html"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">JavaScript</span>
+                                <span class="skill-percent">90%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress js"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Python</span>
+                                <span class="skill-percent">85%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress react"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-info">
+                                <span class="skill-name">Php</span>
+                                <span class="skill-percent">80%</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-progress node"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">Professional Skills</h3>
+                    <div class="radial-skills">
+                        <div class="radial-skill">
+                            <div class="radial-progress" data-percent="90">
+                                <svg class="radial-svg" viewBox="0 0 100 100">
+                                    <circle class="radial-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="radial-fill" cx="50" cy="50" r="45"></circle>
+                                </svg>
+                                <div class="radial-text">90%</div>
+                            </div>
+                            <span class="radial-label">Creativity</span>
+                        </div>
+                        <div class="radial-skill">
+                            <div class="radial-progress" data-percent="85">
+                                <svg class="radial-svg" viewBox="0 0 100 100">
+                                    <circle class="radial-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="radial-fill" cx="50" cy="50" r="45"></circle>
+                                </svg>
+                                <div class="radial-text">85%</div>
+                            </div>
+                            <span class="radial-label">Teamwork</span>
+                        </div>
+                        <div class="radial-skill">
+                            <div class="radial-progress" data-percent="95">
+                                <svg class="radial-svg" viewBox="0 0 100 100">
+                                    <circle class="radial-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="radial-fill" cx="50" cy="50" r="45"></circle>
+                                </svg>
+                                <div class="radial-text">95%</div>
+                            </div>
+                            <span class="radial-label">Communication</span>
+                        </div>
+                        <div class="radial-skill">
+                            <div class="radial-progress" data-percent="80">
+                                <svg class="radial-svg" viewBox="0 0 100 100">
+                                    <circle class="radial-bg" cx="50" cy="50" r="45"></circle>
+                                    <circle class="radial-fill" cx="50" cy="50" r="45"></circle>
+                                </svg>
+                                <div class="radial-text">80%</div>
+                            </div>
+                            <span class="radial-label">Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="section-container">
+            <h2 class="section-title">My <span class="highlight">Projects</span></h2>
+         
+            <div class="projects-grid">
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="img/qe.png" alt="Project 1">
+                        <div class="project-overlay">
+                            <h3 class="project-title">E-commerce QuickDeal</h3>
+                            <p class="project-description">A full-featured online store</p>
+                            <a href="https://quickdeal-snowy.vercel.app/" class="project-link">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="app">
+                    <div class="project-image">
+                        <img src="img/info.png" alt="Project 2">
+                        <div class="project-overlay">
+                            <h3 class="project-title">Info Horizon Pvt Ltd</h3>
+                            <p class="project-description">To Find Careers And Interships</p>
+                            <a href="https://info-tau-lime.vercel.app/" class="project-link">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card" data-category="design">
+                    <div class="project-image">
+                        <img src="img/port.png" alt="Project 3">
+                        <div class="project-overlay">
+                            <h3 class="project-title">PortFolio</h3>
+                            <p class="project-description">My Portfolio Website.</p>
+                            <a href="#" class="project-link">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+</div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Work <span class="highlight">Experience</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2025</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">B-C-A</h3>
+                        <span class="timeline-company">K. Narkhede College of Science (KNCS), Bhusawal.</span>
+                        <p class="timeline-description">Affiliated College of Kavayitri Bahinabai Chaudhari North Maharashtra University, Jalgaon..</p>
+                    </div>
+                </div>
+                            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Courses & <span class="highlight">Certifications</span></h2>
+            <div class="courses-slider">
+                <div class="course-card">
+                    <div class="course-header">
+                        <img src="img/udemy.png" alt="Course Image" class="course-image">
+                        <span class="course-badge">Completed</span>
+                    </div>
+                    <div class="course-body">
+                        <h3 class="course-title">Master Python Programming: The Complete Beginner to Advanced</h3>
+                       
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 24 hours</span>
+                            <span class="course-level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <a href="https://www.udemy.com/certificate/UC-c074dd4f-ae96-49ad-9347-6e42dbf9a983/" class="course-link">View Certificate</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-header">
+                        <img src="img/udemy.png" alt="Course Image" class="course-image">
+                        <span class="course-badge">Completed</span>
+                    </div>
+                    <div class="course-body">
+                        <h3 class="course-title">C++ And Java Training Crash Course for Beginners</h3>
+                       
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 1 hours</span>
+                            <span class="course-level"><i class="fas fa-signal"></i>Advanced</span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <a href="https://www.udemy.com/certificate/UC-f082a1a4-0a0d-4cca-978b-fb64ecdcea30/" class="course-link">View Certificate</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-header">
+                        <img src="img/udemy.png" alt="Course Image" class="course-image">
+                        <span class="course-badge">Completed</span>
+                    </div>
+                    <div class="course-body">
+                        <h3 class="course-title">CSS, JavaScript,PHP And Python Programming All in One Course</h3>
+                        
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i>10 hours</span>
+                            <span class="course-level"><i class="fas fa-signal"></i> Beginner</span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <a href="https://www.udemy.com/certificate/UC-240eecfd-7481-4058-8c1b-c990c6f2ddfa/" class="course-link">View Certificate</a>
+                    </div>
+                </div>
+                <div class="course-card">
+                    <div class="course-header">
+                        <img src="img/udemy.png" alt="Course Image" class="course-image">
+                        <span class="course-badge">Completed</span>
+                    </div>
+                    <div class="course-body">
+                        <h3 class="course-title">Generative AI for Leaders and Managers : A Strategic Guide</h3>
+                     
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 3 hours</span>
+                            <span class="course-level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <a href="https://www.udemy.com/certificate/UC-f77196f1-12b1-49df-8a5a-b25505c26ea9/" class="course-link">View Certificate</a>
+                    </div>
+                </div>
+
+   <div class="course-card">
+                    <div class="course-header">
+                        <img src="img/udemy.png" alt="Course Image" class="course-image">
+                        <span class="course-badge">Completed</span>
+                    </div>
+                    <div class="course-body">
+                        <h3 class="course-title">Diploma in Aviation, Airlines, Air Transportation & Airports</h3>
+                     
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 1 hours</span>
+                            <span class="course-level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <a href="https://www.udemy.com/certificate/UC-b12b9160-ccc1-4bec-8a40-512f5e11429f/" class="course-link">View Certificate</a>
+                    </div>
+                </div>
+
+   <div class="course-card">
+                    <div class="course-header">
+                        <img src="img/udemy.png" alt="Course Image" class="course-image">
+                        <span class="course-badge">Completed</span>
+                    </div>
+                    <div class="course-body">
+                        <h3 class="course-title">Professional Diploma in Program Management</h3>
+                     
+                        <div class="course-meta">
+                            <span class="course-duration"><i class="far fa-clock"></i> 2 hours</span>
+                            <span class="course-level"><i class="fas fa-signal"></i> Advanced</span>
+                        </div>
+                    </div>
+                    <div class="course-footer">
+                        <a href="https://www.udemy.com/certificate/UC-f5105eeb-c1b6-4785-8d91-fbeced0622b4/" class="course-link">View Certificate</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="section-container">
+            <h2 class="section-title">Get In <span class="highlight">Touch</span></h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3 class="contact-subtitle">Contact Information</h3>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Location</h4>
+                            <p>Jalgoan , Maharashtra</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Email</h4>
+                            <p>kulashriingale003@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-icon">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h4>Phone</h4>
+                            <p>7499190046</p>
+                        </div>
+                    </div>
+                
+                </div>
+                <div class="contact-form">
+                    <form id="form" class="form">
+                        <div class="form-group">
+                            <input type="text" id="name" class="form-input" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" class="form-input" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" class="form-input" placeholder="Subject" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" class="form-textarea" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3 class="footer-title">Portfolio</h3>
+                    <p class="footer-text">Innovative developer creating digital experiences that matter.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-menu">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#skills" class="footer-link">Skills</a></li>
+                        <li><a href="#projects" class="footer-link">Projects</a></li>
+                        <li><a href="#contact" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-newsletter">
+                    <h3 class="footer-title">Newsletter</h3>
+                    <p class="footer-text">Subscribe to get updates on my latest projects.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" class="newsletter-input" required>
+                        <button type="submit" class="newsletter-btn"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="copyright">&copy; <span id="year"></span> Kulashri Portfolio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="back-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </a>
+
+    <script src="js/script.js"></script>
+ <script src="js/gsap.js"></script>
+<script src="js/pixel.js"></script>
+
+</body>
+</html>
